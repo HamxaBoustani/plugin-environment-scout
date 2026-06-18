@@ -130,5 +130,5 @@ Scope: cli, admin, rest
 
 ## 👨‍💻 توسعه‌دهنده
 
-* **WandTech** اثر **Hamxa** ([wandtech.ir](https://wandtech.ir))
+* **Hamxa** ([wandtech.ir](https://wandtech.ir))
 * نسخه لایه ران‌تایم: *2.7.0*
