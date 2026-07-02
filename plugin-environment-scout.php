@@ -179,7 +179,7 @@ class Scout_Monitor {
 			return true;
 		}
 
-		if ( preg_match( '/\.(ico|png|jpg|jpeg|gif|css|js|woff|woff2|ttf|eot|svg|map)$/i', $path ) ) {
+		if ( preg_match( '/\.(ico|png|jpg|jpeg|gif|css|js|woff|woff2|ttf|eot|svg|map)\/?$/i', $path ) ) {
 			return true;
 		}
 
