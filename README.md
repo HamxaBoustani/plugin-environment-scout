@@ -124,5 +124,5 @@ No. Thanks to the strict `should_skip` logic dismissing static/management hits, 
 
 ## 👨‍💻 Developer & Brand
 
-* **WandTech** by **Hamxa** ([wandtech.ir](https://wandtech.ir))
+* **WandTech** by **Hamxa Boustani** ([wandtech.ir](https://wandtech.ir))
 * Runtime Layer Version: *2.7.0*
